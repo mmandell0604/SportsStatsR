@@ -4,22 +4,22 @@
 <!-- badges: start -->
 <!-- badges: end -->
 
-The goal of SportsStatsR is to ...
+SportsStatsR is an R package designed to help users analyze, summarize, compare, rank, and visualize sports player statistics. The package provides reusable functions that make it easier to explore player performance and identify statistical trends.
+
+This package was developed as a final project for an R programming course and combines my interest in sports with my experience in data science and analytics
 
 ## Installation
 
-You can install the development version of SportsStatsR like so:
+You can install SportsStatsR directly from GitHub using:
 
-``` r
-# FILL THIS IN! HOW CAN PEOPLE INSTALL YOUR DEV PACKAGE?
-```
+install.packages("devtools")
+devtools::install_github("mmandell0604/SportsStatsR")
 
-## Example
+Load the package with:
 
-This is a basic example which shows you how to solve a common problem:
-
-``` r
 library(SportsStatsR)
-## basic example code
-```
+
+## AI Use Statement
+
+I used AI to help me troubleshoot, mainly with how to get my code to GitHub
 
