@@ -133,4 +133,12 @@ devtools::check()
 devtools::install()
 library(SportsStatsR)
 
-help(package = "SportsStatsR")
+usethis::use_git()
+
+usethis::use_git_config(
+  user.name = "mmandell0604",
+  user.email = "mjman0604@gmail.com"
+)
+
+usethis::use_github()
+
